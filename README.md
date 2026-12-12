@@ -1,3 +1,4 @@
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0F172A,50:2563EB,100:7C3AED&height=200&section=header&text=Dev%20Chouhan&fontSize=50&fontColor=FFFFFF&fontAlignY=38&animation=fadeIn&desc=Developer%20%7C%20Tech%20Enthusiast&descAlignY=58&descSize=16" width="100%" alt="Dev Chouhan Banner"/>
 <div align="center">
 
 <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=26&duration=3000&pause=900&color=38BDF8&center=true&vCenter=true&width=720&lines=Hey%2C+I'm+Dev+Chouhan+%F0%9F%91%8B;Programming+%7C+Data+%7C+Technology;Python+%7C+JavaScript+%7C+SQL;Excel+%7C+Power+BI+%7C+MySQL;Always+Learning.+Always+Building." alt="Typing SVG"/>
