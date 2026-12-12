@@ -1,37 +1,31 @@
 <div align="center">
 
-# 👋 Hey, I'm Dev Chouhan
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=26&duration=3000&pause=900&color=38BDF8&center=true&vCenter=true&width=720&lines=Hey%2C+I'm+Dev+Chouhan+%F0%9F%91%8B;Programming+%7C+Data+%7C+Technology;Python+%7C+JavaScript+%7C+SQL;Excel+%7C+Power+BI+%7C+MySQL;Always+Learning.+Always+Building." alt="Typing SVG"/>
 
-### Frontend Developer | Building for the Web | Exploring New Technologies
+**Exploring Technology • Building Projects • Learning Every Day**
 
-[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=22&duration=3000&pause=1000&color=38BDF8&center=true&vCenter=true&width=600&lines=Frontend+Developer+from+India;Building+Interactive+Web+Experiences;Learning+and+Growing+Every+Day)](https://git.io/typing-svg)
+<a href="https://thedevchouhan.github.io/MyPortfolio/"><img src="https://img.shields.io/badge/Portfolio-Visit-38BDF8?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Portfolio"/></a>
+<a href="mailto:devchouhan3580@gmail.com"><img src="https://img.shields.io/badge/Email-Contact-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/></a>
+<a href="https://www.linkedin.com/in/dev-chouhan-184615256/"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
 
-<a href="https://thedevchouhan.github.io/MyPortfolio/">
-  <img src="https://img.shields.io/badge/Portfolio-Visit-38BDF8?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Portfolio"/>
-</a>
-<a href="mailto:devchouhan3580@gmail.com">
-  <img src="https://img.shields.io/badge/Email-Contact-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/>
-</a>
-<a href="https://github.com/TheDevChouhan">
-  <img src="https://img.shields.io/badge/GitHub-Follow-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"/>
-</a>
-
-<br/><br/>
-
-<img src="https://komarev.com/ghpvc/?username=TheDevChouhan&label=PROFILE+VIEWS&color=38BDF8&style=flat-square" alt="Profile Views"/>
+<img src="https://komarev.com/ghpvc/?username=TheDevChouhan&label=PROFILE+VIEWS&color=38BDF8&style=flat-square" alt="Profile views"/> <img src="https://img.shields.io/github/followers/TheDevChouhan?label=Followers&style=flat-square&color=7C3AED" alt="GitHub followers"/>
 
 </div>
 
 ---
 
-## 🚀 About Me
+## 👨‍💻 About Me
 
-- 👨‍💻 Passionate Frontend Developer from India.
-- 🌐 Love building interactive, responsive and user-friendly websites.
-- 💡 Always exploring new technologies and improving my skills.
-- 🛠️ Enjoy transforming ideas into real-world projects.
-- 📂 Portfolio: [Visit My Portfolio](https://thedevchouhan.github.io/MyPortfolio/)
-- 📫 Email: **devchouhan3580@gmail.com**
+I'm **Dev Chouhan**, from India. I'm passionate about technology, programming, data, and building practical projects.
+
+- 💻 Programming: Python, JavaScript and SQL
+- 🌐 Web technologies: HTML5 and CSS3
+- 📊 Data tools: Microsoft Excel and Power BI
+- 🗄️ Database: MySQL
+- 🛠️ Developer tools: VS Code, Git and GitHub
+- 🌱 Always learning, experimenting and improving through hands-on projects
+
+🌐 **Portfolio:** [thedevchouhan.github.io/MyPortfolio](https://thedevchouhan.github.io/MyPortfolio/) · 📧 **Email:** [devchouhan3580@gmail.com](mailto:devchouhan3580@gmail.com)
 
 ---
 
@@ -39,7 +33,11 @@
 
 <div align="center">
 
-<img src="https://skillicons.dev/icons?i=html,css,js,python,mysql,git,github,vscode&theme=dark" alt="Tech Stack"/>
+<img src="https://skillicons.dev/icons?i=html,css,js,python,mysql,vscode,git,github&theme=dark" alt="HTML, CSS, JavaScript, Python, MySQL, VS Code, Git and GitHub"/>
+
+<br/>
+
+<img src="https://img.shields.io/badge/Microsoft_Excel-217346?style=flat-square&logo=microsoftexcel&logoColor=white" alt="Microsoft Excel"/> <img src="https://img.shields.io/badge/Power_BI-F2C811?style=flat-square&logo=powerbi&logoColor=black" alt="Power BI"/> <img src="https://img.shields.io/badge/SQL-4479A1?style=flat-square&logo=databricks&logoColor=white" alt="SQL"/>
 
 </div>
 
@@ -49,9 +47,10 @@
 
 <div align="center">
 
-<img width="49%" src="https://github-readme-stats.vercel.app/api?username=TheDevChouhan&show_icons=true&theme=tokyonight&hide_border=true" alt="GitHub Stats"/>
+<img width="49%" src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=TheDevChouhan&theme=tokyonight" alt="GitHub statistics"/>
+<img width="49%" src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=TheDevChouhan&theme=tokyonight" alt="Repositories by language"/>
 
-<img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=TheDevChouhan&layout=compact&theme=tokyonight&hide_border=true&langs_count=8" alt="Top Languages"/>
+<img width="100%" src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=TheDevChouhan&theme=tokyonight" alt="GitHub contribution summary"/>
 
 </div>
 
@@ -61,31 +60,7 @@
 
 <div align="center">
 
-<img src="https://streak-stats.demolab.com/?user=TheDevChouhan&theme=tokyonight&hide_border=true" width="70%" alt="GitHub Streak"/>
-
-</div>
-
----
-
-## 📈 Contribution Activity
-
-<div align="center">
-
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=TheDevChouhan&theme=tokyo-night&hide_border=true&area=true" width="100%" alt="Contribution Graph"/>
-
-</div>
-
----
-
-## 🏆 GitHub Profile Summary
-
-<div align="center">
-
-<img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=TheDevChouhan&theme=tokyonight" width="100%" alt="Profile Details"/>
-
-<img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=TheDevChouhan&theme=tokyonight" width="49%" alt="Repos Per Language"/>
-
-<img src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=TheDevChouhan&theme=tokyonight" width="49%" alt="Most Commit Language"/>
+<img width="70%" src="https://streak-stats.demolab.com?user=TheDevChouhan&theme=tokyonight&hide_border=true" alt="GitHub contribution streak"/>
 
 </div>
 
@@ -95,13 +70,8 @@
 
 <div align="center">
 
-<a href="https://github.com/TheDevChouhan?tab=repositories">
-  <img src="https://img.shields.io/badge/Explore-All%20Repositories-7C3AED?style=for-the-badge&logo=github&logoColor=white" alt="Repositories"/>
-</a>
-
-<a href="https://thedevchouhan.github.io/MyPortfolio/">
-  <img src="https://img.shields.io/badge/Visit-My%20Portfolio-38BDF8?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Portfolio"/>
-</a>
+<a href="https://thedevchouhan.github.io/MyPortfolio/"><img src="https://img.shields.io/badge/Personal_Portfolio-Visit-38BDF8?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Personal portfolio"/></a>
+<a href="https://github.com/TheDevChouhan?tab=repositories"><img src="https://img.shields.io/badge/All_Repositories-Explore-7C3AED?style=for-the-badge&logo=github&logoColor=white" alt="All GitHub repositories"/></a>
 
 </div>
 
@@ -111,22 +81,15 @@
 
 <div align="center">
 
-<a href="mailto:devchouhan3580@gmail.com">
-  <img src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Gmail"/>
-</a>
-
-<a href="https://github.com/TheDevChouhan">
-  <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"/>
-</a>
-
-<a href="https://thedevchouhan.github.io/MyPortfolio/">
-  <img src="https://img.shields.io/badge/Portfolio-000000?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Portfolio"/>
-</a>
+<a href="mailto:devchouhan3580@gmail.com"><img src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Gmail"/></a>
+<a href="https://github.com/TheDevChouhan"><img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"/></a>
+<a href="https://www.linkedin.com/in/dev-chouhan-184615256/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
+<a href="https://thedevchouhan.github.io/MyPortfolio/"><img src="https://img.shields.io/badge/Portfolio-000000?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Portfolio"/></a>
 
 <br/><br/>
 
-### 💙 Thanks for visiting my profile!
+**Thanks for visiting my profile! 💙**
 
-**Keep Learning. Keep Building. Keep Growing.**
+*Keep Learning • Keep Building • Keep Growing*
 
 </div>
