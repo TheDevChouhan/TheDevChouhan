@@ -66,6 +66,16 @@ I'm **Dev Chouhan**, from India. I'm passionate about technology, programming, d
 
 ---
 
+## 🐍 Contribution Snake
+
+<div align="center">
+
+<img src="https://raw.githubusercontent.com/TheDevChouhan/TheDevChouhan/output/github-contribution-grid-snake.svg" width="100%" alt="Contribution Snake Animation"/>
+
+</div>
+
+---
+
 ## ⭐ Featured Projects
 
 <div align="center">
